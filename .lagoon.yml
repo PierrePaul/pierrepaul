@@ -2,6 +2,10 @@ docker-compose-yaml: docker-compose.lagoon.yml
 
 project: pierrepaul
 
+# Without this, Lagoon passes LAGOON_GIT_SHA as all zeros (the footer showed v0000000).
+environment_variables:
+  git_sha: 'true'
+
 environments:
   main:
     routes:
