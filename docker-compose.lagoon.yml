@@ -1,0 +1,8 @@
+# Lagoon service definition (docker-compose.yml stays the local dev setup).
+services:
+  node:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    labels:
+      lagoon.type: node   # Lagoon routes to port 3000, which is what Nuxt listens on

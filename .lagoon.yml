@@ -1,0 +1,3 @@
+docker-compose-yaml: docker-compose.lagoon.yml
+
+project: pierrepaul
