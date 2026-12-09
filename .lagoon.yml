@@ -1,3 +1,10 @@
 docker-compose-yaml: docker-compose.lagoon.yml
 
 project: pierrepaul
+
+environments:
+  main:
+    routes:
+      - node:
+          - pierre-paul.com
+          - www.pierre-paul.com
