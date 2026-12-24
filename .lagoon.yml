@@ -12,3 +12,7 @@ environments:
       - node:
           - pierre-paul.com
           - www.pierre-paul.com
+  dev:
+    routes:
+      - node:
+          - dev.pierre-paul.com
