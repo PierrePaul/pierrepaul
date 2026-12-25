@@ -1,9 +1,7 @@
 <template>
   <div>
     <section class="hero wrap">
-      <i18n-t keypath="home.heroTitle" tag="h1" scope="global">
-        <template #banq><span lang="fr">Bibliothèque et Archives nationales du Québec</span></template>
-      </i18n-t>
+      <h1>{{ $t('home.heroTitle') }}</h1>
       <p class="lead">{{ $t('home.heroLead') }}</p>
       <div class="actions">
         <NuxtLink class="btn" :to="{ hash: '#work' }">{{ $t('home.heroCta') }}</NuxtLink>
@@ -24,7 +22,21 @@
         </div>
         <div>
           <article class="feature">
-            <figure class="plate"><img src="/images/projects/banq.png" width="386" height="701" :alt="$t('home.banqAlt')"></figure>
+            <figure class="plate plate-gallery">
+              <img :src="banqSites[activeBanq].src" width="1200" height="648" :alt="$t(`home.${banqSites[activeBanq].alt}`)">
+              <div class="plate-thumbs" role="group" :aria-label="$t('home.banqSitesNav')">
+                <button
+                  v-for="(site, i) in banqSites"
+                  :key="site.label"
+                  type="button"
+                  :aria-pressed="activeBanq === i"
+                  @click="activeBanq = i"
+                >
+                  <img :src="site.src" width="1200" height="648" alt="" aria-hidden="true">
+                  <span class="meta">{{ site.label }}</span>
+                </button>
+              </div>
+            </figure>
             <div>
               <h3><a href="https://www.banq.qc.ca" lang="fr">Bibliothèque et Archives nationales du Québec</a></h3>
               <p>{{ $t('home.banq1') }}</p>
@@ -33,12 +45,20 @@
                 <div><dt class="meta">{{ $t('home.fRole') }}</dt><dd>{{ $t('home.banqRole') }}</dd></div>
                 <div><dt class="meta">{{ $t('home.fSince') }}</dt><dd>{{ $t('home.banqSince') }}</dd></div>
                 <div><dt class="meta">{{ $t('home.fStack') }}</dt><dd>{{ $t('home.banqStack') }}</dd></div>
+                <div>
+                  <dt class="meta">{{ $t('home.fSites') }}</dt>
+                  <dd>
+                    <a href="https://www.banq.qc.ca">www.banq.qc.ca</a>,
+                    <a href="https://numerique.banq.qc.ca">numerique.banq.qc.ca</a>,
+                    <a href="https://danstaclasse.banq.qc.ca">danstaclasse.banq.qc.ca</a>
+                  </dd>
+                </div>
               </dl>
             </div>
           </article>
           <div class="entries">
             <article class="entry">
-              <figure class="plate"><img src="/images/projects/inspq.png" width="385" height="700" loading="lazy" :alt="$t('home.inspqAlt')"></figure>
+              <figure class="plate"><img src="/images/projects/inspq.webp" width="1200" height="648" loading="lazy" :alt="$t('home.inspqAlt')"></figure>
               <div>
                 <h3><a href="https://www.inspq.qc.ca">INSPQ</a></h3>
                 <p>{{ $t('home.inspq') }}</p>
@@ -50,9 +70,9 @@
               </div>
             </article>
             <article class="entry">
-              <figure class="plate"><img src="/images/projects/covidalert-portal.png" width="386" height="701" loading="lazy" :alt="$t('home.covidAlt')"></figure>
+              <figure class="plate plate-portrait"><img src="/images/projects/covidalert-portal.png" width="386" height="701" loading="lazy" :alt="$t('home.covidAlt')"></figure>
               <div>
-                <h3><a href="https://github.com/cds-snc/covid-alert-portal">COVID Alert Portal</a></h3>
+                <h3><a href="https://github.com/cds-snc/covid-alert-portal">{{ $t('home.covidTitle') }}</a></h3>
                 <p>{{ $t('home.covid') }}</p>
                 <dl class="facts">
                   <div><dt class="meta">{{ $t('home.fWhen') }}</dt><dd>{{ $t('home.covidWhen') }}</dd></div>
@@ -190,6 +210,14 @@ const { data: posts } = await usePosts()
 const mine = computed(() => (posts.value ?? []).filter(post => post.language === locale.value))
 // French posts are rare enough that the fourth one would be from 2015.
 const latest = computed(() => mine.value.filter(post => !isOutdated(post.date.slice(0, 4))).slice(0, 4))
+
+// BAnQ runs three Drupal sites; visitors can switch between their screenshots.
+const banqSites = [
+  { src: '/images/projects/banq.webp', label: 'banq.qc.ca', alt: 'banqAlt' },
+  { src: '/images/projects/banq-numerique.webp', label: 'numerique', alt: 'banqNumAlt' },
+  { src: '/images/projects/banq-danstaclasse.webp', label: 'dans ta classe', alt: 'banqClasseAlt' },
+]
+const activeBanq = ref(0)
 
 // Titles and descriptions are in the locale files. Statuses match home.snapshot.
 const pulls = [
