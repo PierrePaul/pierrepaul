@@ -2,6 +2,7 @@
 title: 2 years of silence
 date: 2020-02-20
 category: /dev/random
+topics: [life]
 tags: 
 slug: 2-years-of-silence-what-now
 summary: Two years I haven't written here, let's see why.

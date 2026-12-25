@@ -1,72 +1,93 @@
 <template>
-  <div class="blog">
-    <v-row class="warning" v-if="locale === 'fr'">
-      Salut! J'écris plus souvent en anglais qu'en français (pour l'instant en tout cas)! N'hésite pas à changer la langue de la page, en haut à droite.
-    </v-row>
-    <v-row v-if="pages?.length">
-      <v-col cols="12" md="6" lg="6" xl="4" v-for="(page, idx) in pages" :key="idx">
-        <v-card>
-          <NuxtLink :to="localePath({ name: 'blog-slug', params: { slug: page.slug } })" class="blog-link">
-            <v-img :src="page.cover" v-if="page.cover" height="200px">
-              <v-card-title class="title text-white">{{ page.title }}</v-card-title>
-            </v-img>
-          </NuxtLink>
-          <v-card-subtitle class="subtitle">
-            {{ formatDate(page.date) }}
-          </v-card-subtitle>
-          <v-card-text class="text-subtitle">
-            <p>{{ postSummary(page) }}</p>
-          </v-card-text>
-        </v-card>
-      </v-col>
-    </v-row>
-    <v-row v-else>
-      <v-col cols="12" align="center">
-        {{ $t('errors.no_results') }}
-      </v-col>
-    </v-row>
+  <div class="wrap">
+    <div class="archive-head">
+      <h1>{{ $t('blog.title') }}</h1>
+      <p class="lead">{{ $t('blog.lead', totals) }}</p>
+    </div>
+    <div class="filters">
+      <div class="search">
+        <label for="q">{{ $t('blog.search') }}</label>
+        <input id="q" ref="searchBox" v-model="search" type="search" autocomplete="off">
+      </div>
+      <div class="topics" role="group" :aria-label="$t('blog.topic')">
+        <button
+          v-for="item in topicButtons"
+          :key="item.key"
+          type="button"
+          :aria-pressed="item.key === topic"
+          @click="topic = item.key"
+        >{{ item.key ? $t(`blog.topics.${item.key}`) : $t('blog.all') }}<span>{{ item.count }}</span></button>
+      </div>
+    </div>
+    <p class="meta found" role="status">{{ found.length === mine.length ? $t('blog.found', { total: mine.length }) : $t('blog.foundSome', { count: found.length, total: mine.length }) }}</p>
+    <div v-if="!found.length" class="none">
+      <h2>{{ $t('blog.noneTitle') }}</h2>
+      <p>{{ $t('blog.none') }}</p>
+      <div>
+        <button class="btn" type="button" @click="clear">{{ $t('blog.clear') }}</button>
+        <NuxtLink v-if="foundElsewhere" class="second" :to="{ path: localePath('blog', other), query: { q: search || undefined, topic: topic || undefined } }">{{ $t('blog.other', { count: foundElsewhere }) }}</NuxtLink>
+      </div>
+    </div>
+    <div class="archive">
+      <section v-for="[year, posts] in years" :key="year" class="year">
+        <div class="year-head">
+          <h2>{{ year }}</h2>
+          <p v-if="isOutdated(year)" class="meta">{{ $t('blog.outdated', { year }) }}</p>
+        </div>
+        <PostList :posts="posts" topics />
+      </section>
+    </div>
   </div>
 </template>
 
 <script setup>
 const { locale, t } = useI18n()
 const localePath = useLocalePath()
+const route = useRoute()
+const other = locale.value === 'fr' ? 'en' : 'fr'
 
-const { data: pages } = await useAsyncData(`blog-pages-${locale.value}`, async () => {
-  const result = await queryContent('blog')
-    .where({ status: 'published', language: locale.value })
-    .sort({ date: -1 })
-    .only(['title', 'slug', 'date', 'summary', 'description', 'cover'])
-    .find()
-  return result
+usePageSeo({ title: t('blog.name'), description: t('seo.blog') })
+
+const { data: all } = await usePosts()
+
+// Set by the link to the other language, so a search survives the switch.
+const search = ref(String(route.query.q ?? ''))
+const topic = ref(postTopics.includes(route.query.topic) ? route.query.topic : '')
+const searchBox = ref()
+
+// Ignore case and accents, so "evenement" finds "événement".
+const plain = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+
+const posts = computed(() => (all.value ?? []).map(post => ({
+  ...post,
+  text: plain([post.date, post.title, post.teaser, ...post.topics.map(key => t(`blog.topics.${key}`))].join(' ')),
+})))
+const mine = computed(() => posts.value.filter(post => post.language === locale.value))
+const totals = computed(() => ({
+  en: posts.value.filter(post => post.language === 'en').length,
+  fr: posts.value.filter(post => post.language === 'fr').length,
+}))
+const matches = computed(() => {
+  const words = plain(search.value).split(/\s+/).filter(Boolean)
+  return posts.value.filter(post => (!topic.value || post.topics.includes(topic.value)) && words.every(word => post.text.includes(word)))
+})
+const found = computed(() => matches.value.filter(post => post.language === locale.value))
+const foundElsewhere = computed(() => matches.value.length - found.value.length)
+const topicButtons = computed(() => ['', ...postTopics]
+  .map(key => ({ key, count: mine.value.filter(post => !key || post.topics.includes(key)).length }))
+  .filter(({ key, count }) => count || key === topic.value))
+const years = computed(() => {
+  const groups = new Map()
+  for (const post of found.value) {
+    const year = post.date.slice(0, 4)
+    groups.set(year, [...(groups.get(year) ?? []), post])
+  }
+  return [...groups]
 })
 
-usePageSeo({ title: t('nav.blog'), description: t('seo.blog') })
-
-const formatDate = (date) => {
-  if (!date) return ''
-  return date.slice(0, 10)
+const clear = () => {
+  search.value = ''
+  topic.value = ''
+  searchBox.value.focus()
 }
 </script>
-<style scoped>
-.title {
- background-color: rgba(0, 0, 0, 0.70);
- white-space: normal;
- word-break: break-word;
-}
-.subtitle {
-  padding: 0.5rem 1rem 0;
-}
-.subtitle, .text-subtitle {
-  color: rgba(0,0,0,.6) !important;
-}
-.warning {
-  padding: 1.2rem;
-  background-color: #ffe589 !important;
-}
-@media (width < 1265px) {
-  .warning {
-    padding: 1.2rem 6rem;
-  }
-}
-</style>

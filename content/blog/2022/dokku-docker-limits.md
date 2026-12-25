@@ -2,6 +2,7 @@
 title: Set limits to docker containers, when using dokku
 date: 2022-03-13
 category: sysadmin
+topics: [servers]
 tags: dokku
 slug: limits-docker-containers-dokku
 summary: Got a rogue container taking all your CPU on your dokku instance? When using dokku with multi tenants, it makes sense to set some limits.

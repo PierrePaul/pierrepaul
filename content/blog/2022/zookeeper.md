@@ -2,6 +2,7 @@
 title: My first Drupal contrib module
 date: 2022-03-27
 category: drupal
+topics: [drupal]
 tags: drupal, coding, php
 slug: my-first-drupal-contrib-module-zookeeper
 summary: Even though I have been working with Drupal for more than 10 years, I have never published an open-source contrib module. Today I did.

@@ -2,6 +2,7 @@
 title: Interesting Drupal issue queue tickets
 date: 2024-07-09
 category: Drupal
+topics: [drupal]
 tags: Drupal, Open-source
 slug: interesting-drupal-issue-queue-tickets
 summary: I don't follow enough initiatives on the Drupal project, but here's a few tickets I do follow! 

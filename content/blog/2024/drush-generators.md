@@ -2,6 +2,7 @@
 title: Drush generators
 date: 2024-11-08
 category: Drupal 
+topics: [drupal]
 tags: Drush, Drupal, SDC
 slug: drush-generators
 summary: Tired of copying your smallest module everytime you want to make a new module? Can't remember the synthax to create a new single directory component? Drush generators might be for you.

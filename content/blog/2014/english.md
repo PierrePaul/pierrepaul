@@ -2,6 +2,7 @@
 title: English content
 date: 2014-01-11
 category: /dev/random
+topics: [life]
 slug: english-content
 summary: Some of these articles will now be in english.
 cover: /images/2014/english.jpg

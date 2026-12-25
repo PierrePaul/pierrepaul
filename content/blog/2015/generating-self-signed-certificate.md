@@ -2,6 +2,7 @@
 title: Generating self-signed certificate
 date: 2015-09-01 
 category: Sysadmin
+topics: [servers]
 tags: utils
 slug: generating-self-signed-certificates
 summary: You want SSL everywhere, including in development. Self-signed certificates are perfect for this. Here is a simple one-liner to generate the key and the certificate.

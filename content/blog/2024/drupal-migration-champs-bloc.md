@@ -2,10 +2,12 @@
 title:  Migration de champs de bloc
 date: 2024-05-07
 category: Drupal
+topics: [drupal]
 tags: Drupal, Migration
 slug: drupal-migration-champs-bloc
 summary: Ça nous arrive tous. Les requis initiaux mentionnent un nouveau champ de type texte. Deux mois plus tard, on se rend compte que ce champ devrait pouvoir accepter du contenu HTML. Voici un petit guide pour créer ce nouveau champ, migrer les données dans le nouveau champ et effacer l'ancien.
 cover: /images/2024/migration.webp
+translation: drupal-migrate-block-content-field
 status: published
 language: fr
 ---

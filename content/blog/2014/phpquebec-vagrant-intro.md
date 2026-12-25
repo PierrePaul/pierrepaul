@@ -2,6 +2,7 @@
 title: PHPQuebec - Introduction à Vagrant
 date: 2014-09-02
 category: Contribution
+topics: [servers, community]
 tags: Speaker, Vagrant, DevOps
 slug: phpquebec-introduction-vagrant
 summary: Je présente une bonne introduction à Vagrant pour PHPQuébec jeudi prochain (le 4 septembre 2014). Tout le monde est le bienvenu!

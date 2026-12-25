@@ -2,6 +2,7 @@
 title: flutterup
 date: 2024-05-14
 category: dev
+topics: [servers]
 tags: Flutter
 slug: flutterup
 summary: There's a lot of changes to the Flutter package in the AUR repo. If you're using Manjaro and your flutter is broken, there's an alternative, `flutterup`!

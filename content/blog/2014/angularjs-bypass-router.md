@@ -2,6 +2,7 @@
 title:  Bypass AngularJS route provider
 date: 2014-05-21
 category: Javascript
+topics: [javascript]
 tags: AngularJS
 slug: bypass-angularjs-route-provider
 summary: Thanks to #angularjs, I've found a gem in the google groups. I was trying to bypass the route provider from AngularJS. I was trying to make an oauth2 call to Google from the server side, but AngularJS was preventing the redirection everytime.

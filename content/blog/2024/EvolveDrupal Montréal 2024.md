@@ -2,6 +2,7 @@
 title:  EvolveDrupal Montréal 2024
 date: 2024-04-28
 category: Drupal
+topics: [community, drupal]
 tags: Drupal, Events
 slug: evolve-drupal-montreal-2024
 summary: I miss the good old DrupalcampMontreal, but the next best thing is right around the corner, with EvolveDrupal!

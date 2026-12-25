@@ -3,6 +3,7 @@ title: Drupal Commons
 language: fr
 date: 2012-11-25 
 category: Contribution
+topics: [drupal]
 tags: Drupal, Open-source 
 slug: drupal-commons-montreal 
 cover: /images/2012/drupal-commons.jpg

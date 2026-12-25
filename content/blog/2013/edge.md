@@ -3,6 +3,7 @@ title: Ubuntu Edge
 language: fr
 date: 2013-07-27
 category: /dev/random
+topics: [life]
 tags: Ubuntu, Open-source
 slug: ubuntu-edge
 cover: /images/2013/edge.jpg

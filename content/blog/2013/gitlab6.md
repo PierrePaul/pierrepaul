@@ -5,6 +5,7 @@ date: 2013-09-17
 tags: Git
 slug: gitlab6 
 category: DevOps
+topics: [servers]
 cover: /images/2013/gitlab6.png
 status: published
 ---

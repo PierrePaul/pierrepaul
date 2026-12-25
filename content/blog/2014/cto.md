@@ -2,6 +2,7 @@
 title:  Now a CTO
 date: 2014-12-13
 category: /dev/random
+topics: [life]
 tags: devops
 slug: now-a-cto
 summary: Some of you might have heard, some of you might have seen the LinkedIn update. Here is a quick summary of how I see it and how I feel about it.

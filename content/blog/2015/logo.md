@@ -2,6 +2,7 @@
 title: A logo!
 date: 2015-01-17
 category: /dev/random
+topics: [life]
 tags: Personal Branding
 slug: logo
 summary: It's been a long time since I wanted a logo, but the timing was always wrong. I had no idea what I exactly wanted, so I never try asking a friend for the logo. Today though, I finally have a logo for this small blog!

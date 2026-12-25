@@ -2,6 +2,7 @@
 title: Hipster logo
 date: 2014-01-15
 category: /dev/random
+topics: [life]
 slug: hipster-logo
 summary: Let's create a hipster logo.
 cover: /images/2014/logo.png

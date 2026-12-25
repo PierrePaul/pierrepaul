@@ -3,6 +3,7 @@ title: GitlabHQ
 language: fr
 date: 2013-01-02
 category: DevOps
+topics: [servers]
 tags: Git, Gitlab, Open-source, Contribution 
 slug: gitlabhq
 cover: /images/2013/gitlab.png

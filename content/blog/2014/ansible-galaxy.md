@@ -2,6 +2,7 @@
 title: Lightning talk at devopsmtl about ansible-galaxy
 date: 2014-01-28
 category: Sysadmin
+topics: [servers, community]
 tags: Ansible, DevOps
 slug: ansible-galaxy-lightning-talk
 summary: Lightning talk at devopsmtl next monday (february 3th). I will cover the basics behind ansible-galaxy, how it works and the ideas behind it.

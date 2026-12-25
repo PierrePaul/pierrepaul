@@ -2,6 +2,7 @@
 title:  ngResource
 date: 2014-10-08
 category: Javascript
+topics: [javascript]
 tags: AngularJS
 slug: ngresource
 summary: ngResource and the JSend format does not mix well together. A small warning and explanation.

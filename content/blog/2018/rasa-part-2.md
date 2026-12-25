@@ -2,6 +2,7 @@
 title:  Rasa, part 2
 date: 2018-12-28
 category: python
+topics: [python]
 tags: Natural Language Understanding
 slug: rasa-core-nlu-part-2
 summary: The honeymoon is over, after many months, let's review rasa nlu+core (0.11.x) as it is right now.

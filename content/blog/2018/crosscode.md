@@ -2,6 +2,7 @@
 title: CrossCode 
 date: 2018-12-29
 category: Games
+topics: [games]
 tags: Games
 slug: crosscode
 summary: This small blog is usually centered around programming and system administration, but I love games. Let's talk about CrossCode.

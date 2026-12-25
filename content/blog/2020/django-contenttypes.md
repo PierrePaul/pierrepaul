@@ -2,6 +2,7 @@
 title: RecentActions with custom models
 date: 2020-02-25
 category: django
+topics: [python]
 tags: contenttypes, grappelli
 slug: grappelli-recentactions-custom-models
 summary: You would like to show the recent actions on your custom models, but the docs is not very clear how. Let's see how!

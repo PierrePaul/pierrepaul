@@ -2,6 +2,7 @@
 title:  Phaser Virtual Joystick
 date: 2016-01-24
 category: Javascript 
+topics: [javascript, games]
 tags: Phaser.io, Typescript
 slug: phaser-virtual-joystick
 summary: I've recently started a new personal game and needed a virtual joystick implementation. Here it is, free of all rights.

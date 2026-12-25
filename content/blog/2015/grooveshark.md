@@ -2,6 +2,7 @@
 title: Surprise, Grooveshark est mort!
 date: 2015-05-01
 category: /dev/random
+topics: [life]
 summary: Tout le monde semble surpris de la fin de grooveshark. C'est peut-être le temps de parler un peu de son histoire.
 slug: grooveshark-est-mort
 cover: /images/2015/deadend.jpg

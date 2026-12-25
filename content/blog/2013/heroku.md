@@ -3,6 +3,7 @@ title: Heroku
 language: fr
 date: 2013-06-18 
 category: DevOps
+topics: [servers, python]
 tags: Python
 slug: heroku 
 cover: /images/2013/heroku.jpg

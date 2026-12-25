@@ -12,7 +12,8 @@ export function usePageSeo(page: PageSeo) {
   const { locale } = useI18n()
   const switchLocalePath = useSwitchLocalePath()
   const lang = page.lang ?? locale.value
-  const url = (path: string) => new URL(path, siteUrl).href
+  // Without the query, so a filtered archive keeps the same canonical.
+  const url = (path: string) => new URL(path.split('?')[0]!, siteUrl).href
   const canonical = url(page.path ?? switchLocalePath(locale.value))
   const title = page.title ?? 'Pierre-Paul Lefebvre'
 

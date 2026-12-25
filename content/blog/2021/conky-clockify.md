@@ -2,6 +2,7 @@
 title: Outputing clockify data into conky
 date: 2021-01-24
 category: /dev/random
+topics: [servers]
 tags: concky clockify
 slug: conky-clockify
 summary: Using clockify on a daily basis, I find it useful to show to my timesheet directly on my desktop using conky.

@@ -2,6 +2,7 @@
 title:  PyCon 2014 - part 2
 date: 2014-03-30
 category: /dev/random
+topics: [community, python]
 tags: Python
 slug: pycon-2014-part-two
 summary: Following last post, we will cover the remaining of the session. With keynotes on both days, it should now fit into one article. ☺

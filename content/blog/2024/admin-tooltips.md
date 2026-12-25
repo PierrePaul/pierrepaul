@@ -2,6 +2,7 @@
 title: Admin tooltips
 date: 2024-10-31
 category: Drupal
+topics: [drupal]
 tags: Drupal, module, open-source
 slug: admin-tooltips
 summary: Make your Drupal admin editing a little more fluid and consistent with the admin tooltips module.

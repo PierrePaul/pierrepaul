@@ -2,6 +2,7 @@
 title:  PyCon 2014
 date: 2014-03-27
 category: /dev/random
+topics: [community, python]
 tags: Python
 slug: pycon-2014-day-one
 summary: I'm going to PyCon 2014 in Montreal. Let's try to pinpoint the most interesting sessions and build up my own schedule and try to guide you through some sessions of the schedule.

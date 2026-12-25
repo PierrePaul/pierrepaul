@@ -3,6 +3,7 @@ title: DrupalCamp Montréal 2013, petit pain dans le four
 language: fr
 date: 2013-08-25
 category: DrupalMontréal
+topics: [community, drupal]
 tags: DrupalMontreal, Événement
 slug: drupalcamp-montreal-2013-init
 cover: /images/2013/drupalcampmontreal2012-group.jpg

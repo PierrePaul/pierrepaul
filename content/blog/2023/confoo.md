@@ -2,6 +2,7 @@
 title:  Confoo 2023
 date: 2023-03-07
 category: /dev/random
+topics: [community]
 tags: Conferences
 slug: confoo-2023
 summary: First in person conference since a very long time for me. I had a blast at Confoo 2023, even though no one was talking about any framework I was interested in.

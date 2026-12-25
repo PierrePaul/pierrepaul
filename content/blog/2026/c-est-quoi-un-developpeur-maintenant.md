@@ -2,19 +2,22 @@
 title: C'est quoi un développeur maintenant ?
 date: 2026-03-30
 category: /dev/random
+topics: [life]
 tags: AI
 slug: c-est-quoi-un-developpeur-maintenant
 summary: Avec l'IA qui repousse les limites chaque jour, c'est quoi un développeur maintenant ?
 cover: /images/2026/what-s-a-developer.png
 pictureCopyrightsText: Merci à l'IA pour cette suggestion...
 pictureCopyrights:
+coverAlt: "Éditeur de code avec le brouillon de cet article. L’IA suggère, en anglais : « 2026 is a year where I’m not sure what the future holds for me. »"
+translation: what-s-a-developer-now
 status: published
 language: fr
 ---
 
 J'ai récemment regardé cette [vidéo sur YouTube par Primeagen + Mo Bitar](https://www.youtube.com/watch?v=_vB0PDzaa7I).
 
-::YouTube{id="_vB0PDzaa7I"}
+::YouTube{id="_vB0PDzaa7I" title="I was a 10x engineer Now I’m useless | Prime Reacts" poster="/images/2026/developer-video.jpg"}
 ::
 
 Qu'on les aime ou non, c'est une vidéo qui a résonné profondément en moi.

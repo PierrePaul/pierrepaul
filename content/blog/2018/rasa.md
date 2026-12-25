@@ -2,6 +2,7 @@
 title:  Rasa Core/NLU
 date: 2018-09-13
 category: python
+topics: [python]
 tags: Natural Language Understanding
 slug: rasa-core-nlu
 summary: I've been working for the past 4 months with Rasa Core and Rasa NLU. I've become a fan boy and I'd like to show you how simple and fun it is.

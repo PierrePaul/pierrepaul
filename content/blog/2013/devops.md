@@ -3,6 +3,7 @@ title: DevOps
 language: fr
 date: 2013-10-30
 category: DevOps 
+topics: [community, servers]
 tags: DevOps Montreal
 slug: devops
 cover: /images/2013/devops.png

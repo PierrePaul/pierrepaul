@@ -3,6 +3,7 @@ title: Codesprint
 language: fr
 date: 2013-01-15
 category: Contribution 
+topics: [community, drupal]
 tags: Drupal, Drupal 8
 slug: codesprint-koumbit 
 cover: /images/2013/codesprint.png

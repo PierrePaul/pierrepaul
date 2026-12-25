@@ -1,122 +1,233 @@
 <template>
-  <v-container>
-    <v-row>
-      <v-col cols="12" align="center">
-        <h1 id="top" class="text-h1">{{ $t("index.title") }}</h1>
-      </v-col>
-    </v-row>
-    <v-row>
-      <v-col cols="12" align="center">
-        <h2 id="blog" class="text-h2">{{ $t('index.latest') }}</h2>
-      </v-col>
-      <v-col cols="12" md="6" lg="4" v-for="article in articles" :key="article.slug">
-        <IndexBlog :article="article" />
-      </v-col>
-    </v-row>
-    <v-row>
-      <v-col cols="12" align="center">
-        <h2 id="expertise" class="text-h2">Expertise</h2>
-      </v-col>
-      <v-col cols="12" md="4" sm="6" class="text-center">
-        <IndexExpertise title="PHP" subtitle="Drupal 7/8/9/10/11">
-          <img src="~/assets/drupal.svg" />
-        </IndexExpertise>
-      </v-col>
-      <v-col cols="12" md="4" sm="6" class="text-center">
-        <IndexExpertise title="Python" subtitle="Django, Wagtail">
-          <img src="~/assets/django.svg" />
-        </IndexExpertise>
-      </v-col>
-      <v-col cols="12" md="4" sm="6" class="text-center">
-        <IndexExpertise title="DevOps/CI" subtitle="Docker, docker-compose, Gitlab/Github/Bitbucket and even Azure DevOps pipelines">
-          <img src="~/assets/docker.svg" />
-        </IndexExpertise>
-      </v-col>
-    </v-row>
-    <v-row>
-      <v-col cols="12" align="center">
-        <h2 id="projects" class="text-h2">{{ $t('index.projects.title') }}</h2>
-      </v-col>
-      <v-col cols="12" sm="6" lg="4">
-        <Project name="BAnQ" :description="$t('index.projects.banq')" image="banq.png" link="https://www.banq.qc.ca" />
-      </v-col>
-      <v-col cols="12" sm="6" lg="4">
-        <Project name="INSPQ" :description="$t('index.projects.inspq')" image="inspq.png" link="https://www.inspq.qc.ca" />
-      </v-col>
-      <v-col cols="12" sm="6" lg="4">
-        <Project name="COVID Alert Portal" :description="$t('index.projects.covidalert')" image="covidalert-portal.png" link="https://github.com/cds-snc/covid-alert-portal" />
-      </v-col>
-    </v-row>
-    <v-row>
-      <v-col cols="12">
-        <h2 id="me" class="text-h2">{{$t('index.me')}}</h2>
-      </v-col>
-      <v-col cols="12" v-if="locale === 'en'" class="text-body-1">
-        <p>As said earlier, I started off as a web developer, following CEGEP, where I studied "informatique de gestion" and then one year at the ETS. After my two first years as a professional web developer, I started getting really interested in system administration. This attraction helped me get a better understanding of the low level packages that would be used later on to deliver faster, more responsive web applications.</p>
-        <p>From June 2013 to November 2016, I've been the main Sysadmin at Pheromone, managing a not so small cluster of servers. Some being VMWare, others being OpenVZ contexts while others were Amazon EC2.</p>
-        <p>From November 2016 to May 2018, I was promoted CTO to a new Pheromone subentity named StudioQi, focused on creating games.</p>
-        <p>Between August 2018 up to 2019, I have been working with Francois Viens on multiple (and very cool contracts), like Dis-Moi or TradeSpecifix.</p>
-        <p>In 2019, with Edouard and Francois, we decided to create a new company, called FIXRS, where developers no longer need to choose between family and work.</p>
-        <p>In 2024, I decide to leave the entrepreneur world to join full time the <a href="https://www.banq.qc.ca">BAnQ</a> team full time, as a Drupal team lead.</p>
-      </v-col>
-      <v-col cols="12" v-if="locale === 'fr'" class="text-body-1">
-        <p>J'ai commencé ma carrière en tant que développeur web, suivant ma formation en informatique de gestion au collège de Maisonneuve et d'une année à l'ETS en génie informatique.</p>
-        <p>Après mes deux premières années, j'ai commencé à m'intéresser sérieusement à l'administration de système.</p>
-        <p>Cette attirance soudaine venait principalement du besoin de rendre mes applications PHP plus rapides et par le fait même, plus agréables.</p>
-        <p>De 2014 à 2016, j'ai travaillé en tant qu'administrateur système (sysadmin) pour gérer un parc informatique assez important chez Phéromone.</p>
-        <p>En 2016, lors de l'ouverture de StudioQi, une sous entité de Phéromone, j'ai été promus au poste de CTO pour gérer l'équipe d'une vinghtaine de personnes.</p>
-        <p>À l'été 2018, j'ai décidé de quitté StudioQi pour me joindre à Francois Viens, pour travailler sur le mandat de Dis-Moi, qui essait de prévenir le suicide chez les jeunes de 12-18 ans.</p>
-        <p>Début 2019, avec Francois et Édouard, nous avons créer une nouvelle compagnie nommée FIXRS, où les développeurs n'ont plus à choisir entre famille et boulot.</p>
-        <p>En 2024 je décide de quitter l'aventure de l'entreprenariat pour me joindre à temps plein à <a href="https://www.banq.qc.ca">BAnQ</a> en tant que responsable technique, spécialiste Drupal.</p>
-      </v-col>
-    </v-row>
-    <v-row>
-      <v-col>
-        <h2 id="contact" class="text-h2">{{$t('index.contact')}}</h2>
-      </v-col>
-      <v-col cols="12" v-if="locale === 'fr'" class="text-body-1">
-        <p>Vous pouvez me contacter via info[@]pierre-paul.com (<a href="/pierrepaul.pgp" target="_blank">clef PGP</a>) ou via <a href="https://www.linkedin.com/in/pierrepaull/" target="_blank">LinkedIn</a>.</p>
-        <p>Pour mon courriel professionnel, pp.lefebvre[@]banq.qc.ca <a href="/banq.pgp" target="_blank">ma clef est ici</a>.</p>
-        <p>Ou encore via <a rel="me" href="https://mastodon.social/@pierrepaul">Mastodon</a>.</p>
-      </v-col>
-      <v-col cols="12" v-if="locale === 'en'" class="text-body-1">
-        <p>You can contact me via info[@]pierre-paul.com (<a href="/pierrepaul.pgp" target="_blank">PGP key</a>) or via <a href="https://www.linkedin.com/in/pierrepaull/" target="_blank">LinkedIn</a>.</p>
-        <p>For my professional email pp.lefebvre[@]banq.qc.ca you can get my <a href="/banq.pgp" target="_blank">PGP key here</a>.</p>
-        <p>Or on <a rel="me" href="https://mastodon.social/@pierrepaul">Mastodon</a>.</p>
-      </v-col>
-    </v-row>
-    <v-row>
-      <v-col cols="12" class="text-center text-caption text-medium-emphasis">
-        v{{ version }}
-      </v-col>
-    </v-row>
-  </v-container>
+  <div>
+    <section class="hero wrap">
+      <i18n-t keypath="home.heroTitle" tag="h1" scope="global">
+        <template #banq><span lang="fr">Bibliothèque et Archives nationales du Québec</span></template>
+      </i18n-t>
+      <p class="lead">{{ $t('home.heroLead') }}</p>
+      <div class="actions">
+        <NuxtLink class="btn" :to="{ hash: '#work' }">{{ $t('home.heroCta') }}</NuxtLink>
+        <NuxtLink class="plain" :to="{ hash: '#contact' }">{{ $t('home.heroContact') }}</NuxtLink>
+      </div>
+      <dl class="card">
+        <div><dt class="meta">{{ $t('home.cardNow') }}</dt><dd>{{ $t('home.cardNowV') }}</dd></div>
+        <div><dt class="meta">{{ $t('home.cardRel') }}</dt><dd><a href="https://www.drupal.org/project/canvas_component_roles">Canvas Component Roles</a></dd></div>
+        <div v-if="mine[0]"><dt class="meta">{{ $t('home.cardPost', { date: mine[0].date }) }}</dt><dd><NuxtLink :to="postPath(mine[0])">{{ mine[0].title }}</NuxtLink></dd></div>
+      </dl>
+    </section>
+
+    <section id="work" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>{{ $t('home.workTitle') }}</h2>
+          <p>{{ $t('home.workIntro') }}</p>
+        </div>
+        <div>
+          <article class="feature">
+            <figure class="plate"><img src="/images/projects/banq.png" width="386" height="701" :alt="$t('home.banqAlt')"></figure>
+            <div>
+              <h3><a href="https://www.banq.qc.ca" lang="fr">Bibliothèque et Archives nationales du Québec</a></h3>
+              <p>{{ $t('home.banq1') }}</p>
+              <p>{{ $t('home.banq2') }}</p>
+              <dl class="facts">
+                <div><dt class="meta">{{ $t('home.fRole') }}</dt><dd>{{ $t('home.banqRole') }}</dd></div>
+                <div><dt class="meta">{{ $t('home.fSince') }}</dt><dd>{{ $t('home.banqSince') }}</dd></div>
+                <div><dt class="meta">{{ $t('home.fStack') }}</dt><dd>{{ $t('home.banqStack') }}</dd></div>
+              </dl>
+            </div>
+          </article>
+          <div class="entries">
+            <article class="entry">
+              <figure class="plate"><img src="/images/projects/inspq.png" width="385" height="700" loading="lazy" :alt="$t('home.inspqAlt')"></figure>
+              <div>
+                <h3><a href="https://www.inspq.qc.ca">INSPQ</a></h3>
+                <p>{{ $t('home.inspq') }}</p>
+                <dl class="facts">
+                  <div><dt class="meta">{{ $t('home.fWhen') }}</dt><dd>{{ $t('home.inspqWhen') }}</dd></div>
+                  <div><dt class="meta">{{ $t('home.fRole') }}</dt><dd>{{ $t('home.inspqRole') }}</dd></div>
+                  <div><dt class="meta">{{ $t('home.fStack') }}</dt><dd>{{ $t('home.inspqStack') }}</dd></div>
+                </dl>
+              </div>
+            </article>
+            <article class="entry">
+              <figure class="plate"><img src="/images/projects/covidalert-portal.png" width="386" height="701" loading="lazy" :alt="$t('home.covidAlt')"></figure>
+              <div>
+                <h3><a href="https://github.com/cds-snc/covid-alert-portal">COVID Alert Portal</a></h3>
+                <p>{{ $t('home.covid') }}</p>
+                <dl class="facts">
+                  <div><dt class="meta">{{ $t('home.fWhen') }}</dt><dd>{{ $t('home.covidWhen') }}</dd></div>
+                  <div><dt class="meta">{{ $t('home.fCode') }}</dt><dd>{{ $t('home.covidCode') }}</dd></div>
+                  <div><dt class="meta">{{ $t('home.fStack') }}</dt><dd>Python, Django</dd></div>
+                </dl>
+              </div>
+            </article>
+          </div>
+          <div class="log">
+            <h3><a href="https://evolvingweb.com/projects">{{ $t('home.ewTitle') }}</a></h3>
+            <p>{{ $t('home.ewIntro') }}</p>
+            <ol>
+              <li><span class="meta">{{ $t('home.ew1t') }}</span><div><a href="https://sollio.coop">{{ $t('home.ew1h') }}</a><p>{{ $t('home.ew1') }}</p></div></li>
+              <li><span class="meta">2025</span><div><a href="https://www.princeedwardisland.ca">{{ $t('home.ew2h') }}</a><p>{{ $t('home.ew2') }}</p></div></li>
+              <li><span class="meta">2025</span><div><a href="https://climatedata.ca">{{ $t('home.ew3h') }}</a><p>{{ $t('home.ew3') }} <a href="https://github.com/CanadianClimateDataPortal/climatedata-wp-theme/pulls?q=author%3APierrePaul">{{ $t('home.ew3Code') }}</a></p></div></li>
+              <li><span class="meta">{{ $t('home.ew4t') }}</span><div><a href="https://www.bonjourquebec.com">Bonjour Québec</a><p>{{ $t('home.ew4') }}</p></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="open-source" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>{{ $t('home.ossTitle') }}</h2>
+          <p>{{ $t('home.ossIntro') }}</p>
+        </div>
+        <div>
+          <div class="modules">
+            <article class="module">
+              <h3><a href="https://www.drupal.org/project/canvas_component_scheduler">Canvas Component Scheduler</a></h3>
+              <p class="meta">{{ $t('home.schedMeta') }}</p>
+              <p>{{ $t('home.sched') }}</p>
+              <CanvasDemo kind="schedule" />
+            </article>
+            <article class="module">
+              <h3><a href="https://www.drupal.org/project/canvas_component_roles">Canvas Component Roles</a></h3>
+              <p class="meta">{{ $t('home.rolesMeta') }}</p>
+              <p>{{ $t('home.roles') }}</p>
+              <CanvasDemo kind="roles" />
+            </article>
+          </div>
+
+          <div class="log">
+            <h3><a href="https://github.com/webrecorder/browsertrix">Browsertrix</a></h3>
+            <p>{{ $t('home.btIntro') }}</p>
+            <ol>
+              <li v-for="pull in pulls" :key="pull.id">
+                <span class="status" :class="{ merged: pull.merged }">{{ $t(pull.merged ? 'home.merged' : 'home.open') }}</span>
+                <div><a :href="`https://github.com/webrecorder/browsertrix/pull/${pull.id}`">{{ $t(`home.${pull.key}`) }}</a><p>{{ $t(`home.${pull.key}d`) }}</p></div>
+              </li>
+            </ol>
+            <p class="meta snapshot">{{ $t('home.snapshot') }}</p>
+            <i18n-t class="also" keypath="home.also" tag="p" scope="global">
+              <template #ddev><a href="https://github.com/ddev/ddev/pulls?q=author%3APierrePaul">DDEV</a></template>
+              <template #coder><a href="https://github.com/ddev/coder-ddev/pulls?q=author%3APierrePaul">coder-ddev</a></template>
+              <template #xhgui><a href="https://github.com/perftools/xhgui/pulls?q=author%3APierrePaul">XHGui</a></template>
+              <template #dcg><a href="https://github.com/Chi-teck/drupal-code-generator/pulls?q=author%3APierrePaul">Drupal Code Generator</a></template>
+            </i18n-t>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>{{ $t('home.writingTitle') }}</h2>
+          <p>{{ $t('home.writingIntro') }}</p>
+        </div>
+        <div>
+          <PostList :posts="latest" />
+          <NuxtLink class="more" :to="localePath('blog')">{{ $t('home.allPosts', { count: mine.length }) }}</NuxtLink>
+        </div>
+      </div>
+    </section>
+
+    <section id="path" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>{{ $t('home.pathTitle') }}</h2>
+          <p>{{ $t('home.pathIntro') }}</p>
+        </div>
+        <div>
+          <ol class="path">
+            <li v-for="(job, i) in jobs" :key="i" :class="{ now: i === 0 }">
+              <span class="meta">{{ $t(`home.p${i + 1}t`) }}</span>
+              <div><h3>{{ job || $t(`home.p${i + 1}h`) }}</h3><p>{{ $t(`home.p${i + 1}`) }}</p></div>
+            </li>
+          </ol>
+          <dl class="tools">
+            <div><dt>PHP</dt><dd>{{ $t('home.t1') }}</dd></div>
+            <div><dt>Python</dt><dd>{{ $t('home.t2') }}</dd></div>
+            <div><dt>{{ $t('home.t3h') }}</dt><dd>{{ $t('home.t3') }}</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>{{ $t('home.contactTitle') }}</h2>
+        <div>
+          <div v-for="address in addresses" :key="address.host" class="address">
+            <span class="meta">{{ $t(`home.${address.label}`) }}</span>
+            <strong>{{ address.user }}[@]{{ address.host }}</strong>
+            <div class="row">
+              <button class="copy" type="button" @click="copy(address)">{{ $t('home.copy') }}</button>
+              <a :href="address.key" target="_blank" rel="noopener">{{ $t(`home.${address.keyLabel}`) }}</a>
+            </div>
+          </div>
+          <div class="social">
+            <a href="https://www.linkedin.com/in/pierrepaull/">LinkedIn</a>
+            <a rel="me" href="https://mastodon.social/@pierrepaul">Mastodon</a>
+            <a href="https://github.com/PierrePaul">GitHub</a>
+          </div>
+          <p class="meta" role="status">{{ copyStatus }}</p>
+        </div>
+      </div>
+    </section>
+  </div>
 </template>
 
 <script setup>
 const { locale, t } = useI18n()
+const localePath = useLocalePath()
+
 usePageSeo({ description: t('seo.home') })
-const version = useRuntimeConfig().public.version.slice(0, 7)
-const { data: articles } = await useAsyncData(`articles-${locale.value}`, async () => {
-  const result = await queryContent('blog')
-    .where({ status: 'published', language: locale.value })
-    .sort({ date: -1 })
-    .only(['title', 'slug', 'date', 'summary', 'description', 'cover'])
-    .limit(3)
-    .find()
-  return result
+useHead({ title: t('seo.homeTitle'), titleTemplate: '%s' })
+useSeoMeta({ ogTitle: t('seo.homeTitle') })
+
+const { data: posts } = await usePosts()
+const mine = computed(() => (posts.value ?? []).filter(post => post.language === locale.value))
+// French posts are rare enough that the fourth one would be from 2015.
+const latest = computed(() => mine.value.filter(post => !isOutdated(post.date.slice(0, 4))).slice(0, 4))
+
+// Titles and descriptions are in the locale files. Statuses match home.snapshot.
+const pulls = [
+  { id: 3784, key: 'pr1', merged: true },
+  { id: 3851, key: 'pr2' },
+  { id: 3835, key: 'pr3' },
+  { id: 3785, key: 'pr4' },
+]
+// Company names. An empty one is translated.
+const jobs = ['BAnQ', 'Evolving Web', 'BAnQ', 'FIXRS', '', 'StudioQi', '']
+const addresses = [
+  { user: 'info', host: 'pierre-paul.com', label: 'personal', key: '/pierrepaul.pgp', keyLabel: 'pgp1' },
+  { user: 'pp.lefebvre', host: 'banq.qc.ca', label: 'pro', key: '/banq.pgp', keyLabel: 'pgp2' },
+]
+
+const copyStatus = ref('')
+const copy = async ({ user, host }) => {
+  const address = `${user}@${host}`
+  try {
+    await navigator.clipboard.writeText(address)
+    copyStatus.value = t('home.copied', { address })
+  } catch {
+    copyStatus.value = t('home.copyFailed', { address })
+  }
+}
+
+// Tells the header which section is on screen.
+const section = useHomeSection()
+let spy
+onMounted(() => {
+  spy = new IntersectionObserver(items => items.forEach(({ target, isIntersecting }) => {
+    if (isIntersecting) section.value = target.id
+    else if (section.value === target.id) section.value = ''
+  }), { rootMargin: '-35% 0px -64% 0px' })
+  for (const id of ['work', 'open-source', 'writing', 'path', 'contact']) spy.observe(document.getElementById(id))
+})
+onBeforeUnmount(() => {
+  spy?.disconnect()
+  section.value = ''
 })
 </script>
-
-<style scoped>
-.text-h1 {
-  font-size: 6rem !important;
-  font-weight: 300;
-  padding: 0;
-}
-.text-h2 {
-  font-size: 3rem !important;
-  font-weight: 300;
-  padding: 0;
-}
-</style>

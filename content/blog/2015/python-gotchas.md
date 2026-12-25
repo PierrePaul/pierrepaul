@@ -2,6 +2,7 @@
 title:  Python gotcha
 date: 2015-10-29
 category: Python
+topics: [python]
 slug: python-gotcha
 summary: Got bitten recently by a hard to find gotcha (not a bug, just something that you need to keep in mind). I invite you to read further, so you don't loose your time too!
 cover: /images/2015/python-gotchas.jpg

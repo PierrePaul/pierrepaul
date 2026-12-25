@@ -3,6 +3,7 @@ title: Premier commit
 language: fr
 date: 2012-09-28
 category: Contribution
+topics: [drupal]
 slug: premier-commit
 summary: Dur à croire, moi qui est un fervent utilisateur de Drupal, jusqu'à ce jour je n'avais jamais publié de modules ou fait de rustine(patch). C'est maintenant chose faite!
 cover: /images/2012/I-have-no-idea-what-I-am-doing.jpg

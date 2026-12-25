@@ -2,6 +2,7 @@
 title: Vagrant-Control
 date: 2014-09-21
 category: Contribution
+topics: [servers, python]
 tags: Python, AngularJS, Flask
 slug: vagrant-control-mp47
 summary: Vagrant-Control is a project I have been working on for the past year. It's web UI to control a small cluster of Vagrant projects with many providers out of the box (vsphere/vmware, lxc, virtualbox, etc).

@@ -2,6 +2,7 @@
 title: How to become a co-maintainer for an existing Drupal module
 date: 2024-10-08
 category: drupal
+topics: [drupal]
 tags: Zombieland
 slug: become-maintainer-drupal-module
 summary: Let's be honest, there's lot of Drupal modules out there that would need some clean up and some porting to Drupal 10 or Drupal 11. Let's see how you can help.

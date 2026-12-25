@@ -2,6 +2,7 @@
 title: htop
 date: 2014-10-22
 category: Sysadmin
+topics: [servers]
 tags: utils
 slug: htop
 summary: On visite ou re-visite un petit utilitaire très utile, htop. Notamment les fonctions strace et lsof.

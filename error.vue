@@ -1,10 +1,10 @@
 <template>
   <NuxtLayout>
-    <h1>{{ title }}</h1>
-    <p class="mb-5">
-      <a :href="localePath({ name: 'index' })">{{ $t('errors.home') }}</a>
-    </p>
-    <img src="/cake1.jpg" alt="" style="max-width: min(400px, 100%)">
+    <div class="wrap error-page">
+      <h1>{{ title }}</h1>
+      <p><a class="btn" :href="localePath({ name: 'index' })">{{ $t('errors.home') }}</a></p>
+      <img src="/cake1.jpg" alt="" width="400">
+    </div>
   </NuxtLayout>
 </template>
 

@@ -5,6 +5,7 @@ date: 2013-07-01
 tags: Python
 slug: pelican 
 category: /dev/random
+topics: [python]
 cover: /images/2013/pelican.jpg
 pictureCopyrights: http://poseidonsimons-s.deviantart.com/art/pelican-surfing-62018714 
 status: published

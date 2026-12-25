@@ -2,6 +2,7 @@
 title: YulDev #2
 date: 2014-06-03
 category: Contribution
+topics: [community]
 tags: Event
 slug: yuldev-2
 summary: Le YulDev, c'est quoi? Quelle  est l'histoire derrière tout ça? Un court article pour expliquer d'où ça vient, les idées qui ont poussés la création de cet événement.

@@ -4,6 +4,7 @@ language: fr
 date: 2013-07-03
 slug: apt-fast
 category: Sysadmin
+topics: [servers]
 cover: /images/2013/lightning.jpg
 pictureCopyrights: http://daxxe.deviantart.com/art/Lightning-Power-208734013
 status: published

@@ -2,6 +2,7 @@
 title: Algorithms
 date: 2016-01-20
 category: /dev/random
+topics: [games]
 tags: 
 slug: Algorithms
 summary: Stumbled on this, via Hacker News. It's a pacman little game. You have to use different algorithms to build the best path to get all the food.

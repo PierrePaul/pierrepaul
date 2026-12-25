@@ -12,14 +12,22 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' }
       ],
       link: [
-        { rel: 'preconnect', href: "https://fonts.googleapis.com"},
-        { rel: 'preconnect', href: "https://fonts.gstatic.com", crossorigin: ""},
-        { rel: 'stylesheet', href: "https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&family=Roboto:wght@300;400;700&display=swap"},
-        { rel: 'stylesheet', href: "https://fonts.googleapis.com/css2?family=Cardo&display=swap"},
-        { rel: 'icon', type: 'image/x-icon', href: '/square-logo.png' }
-      ]
+        { rel: 'icon', type: 'image/png', href: '/square-logo.png' }
+      ],
+      // Sets the theme before the styles load, so dark mode does not flash.
+      script: [
+        {
+          tagPriority: 'critical',
+          innerHTML: `(() => {
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch {}
+  document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+})();`,
+        },
+      ],
     },
   },
+  css: ['~/assets/css/site.css'],
   runtimeConfig: {
     public: {
       version: 'dev',
@@ -28,7 +36,6 @@ export default defineNuxtConfig({
   modules: [
     '@nuxt/content',
     '@nuxtjs/i18n',
-    'vuetify-nuxt-module',
   ],
   i18n: {
     baseUrl: 'https://pierre-paul.com',
@@ -51,33 +58,16 @@ export default defineNuxtConfig({
     langDir: '../locales/',
     strategy: 'prefix_except_default',
   },
-  vuetify: {
-    moduleOptions: {
-      /* module specific options */
-    },
-    vuetifyOptions: {
-      theme: {
-        defaultTheme: 'light',
-        themes: {
-          dark: {
-            colors: {
-              primary: '#1976D2',
-              accent: '#424242',
-              secondary: '#FFB300',
-              info: '#26A69A',
-              warning: '#FFC107',
-              error: '#DD2C00',
-              success: '#00E676',
-            }
-          }
-        }
-      }
-    }
-  },
   content: {
     components: true,
+    markdown: {
+      anchorLinks: false,
+    },
     highlight: {
-      theme: 'github-light',
+      theme: {
+        default: 'github-light',
+        dark: 'github-dark',
+      },
       langs: [
         'python',
         'php',

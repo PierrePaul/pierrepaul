@@ -3,6 +3,7 @@ title: DrupalCamp Montréal 2013
 language: fr
 date: 2013-10-31
 category: DrupalMontréal
+topics: [community, drupal]
 tags: Contribution, Conférence
 slug: drupalcamp-montreal
 summary: Petit résumé du camp. Les bons coups, les mauvais, les coups de coeurs. Point de vue d'un administrateur de l'organisation.

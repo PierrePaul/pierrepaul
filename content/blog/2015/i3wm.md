@@ -2,6 +2,7 @@
 title:  Tiling window manager (twm) - i3
 date: 2015-08-27
 category: Sysadmin
+topics: [servers]
 slug: i3wm
 summary: I've recently switched to a tiling window manager called i3 (or i3wm). Here are my thoughts so far.
 cover: /images/2015/i3wm.png

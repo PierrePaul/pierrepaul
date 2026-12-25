@@ -2,6 +2,7 @@
 title:  Drupal documentation
 date: 2024-04-14
 category: drupal
+topics: [drupal]
 tags: drupal
 slug: drupal-documentation
 summary: With so many releases under it's belt, it's not always easy to find up to date and relevant documentation about Drupal development. Let me show you a little something...
