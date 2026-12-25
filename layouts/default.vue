@@ -11,7 +11,7 @@
       v-model="drawer"
     >
       <div class="brand">
-        <NuxtLink to="/">Pierre Paul</NuxtLink>
+        <NuxtLink :to="localePath({ name: 'index' })">Pierre Paul</NuxtLink>
       </div>
       <v-list>
         <v-list-item

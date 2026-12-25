@@ -4,7 +4,7 @@ date: 2015-08-27
 category: Sysadmin
 slug: i3wm
 summary: I've recently switched to a tiling window manager called i3 (or i3wm). Here are my thoughts so far.
-cover: images/2015/i3wm.png
+cover: /images/2015/i3wm.png
 status: published
 language: en
 ---

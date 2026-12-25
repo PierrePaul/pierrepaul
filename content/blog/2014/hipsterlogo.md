@@ -4,7 +4,7 @@ date: 2014-01-15
 category: /dev/random
 slug: hipster-logo
 summary: Let's create a hipster logo.
-cover: images/2014/logo.png
+cover: /images/2014/logo.png
 status: published
 language: en
 ---

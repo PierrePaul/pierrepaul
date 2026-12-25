@@ -4,8 +4,9 @@ language: fr
 date: 2013-07-03
 slug: apt-fast
 category: Sysadmin
-cover: images/2013/lightning.jpg
+cover: /images/2013/lightning.jpg
 pictureCopyrights: http://daxxe.deviantart.com/art/Lightning-Power-208734013
+status: published
 ---
 <p>Si vous travaillez sur une plateforme ubuntu ou si vous avez des serveurs ubuntu, beaucoup trop souvent vous avez à faire <code>apt-get install mon_super_package_x</code>. À la longue, vous perdez beaucoup moins de temps que ceux qui compilent leur propres paquets, mais c'est du temps qui s'empile petit peu à petit peu.</p>
 <p>Je suis recemment tombé sur une petite application nommé <em>apt-fast</em>. Un peu comme les "download accelerators" du bon vieux temps, apt-fast sectionne le téléchargement de chaque fichier en petits morceaux qui peuvent être téléchargés de plusieurs sources. L'application utilise les mêmes sources qui sont définies dans apt-get.</p>

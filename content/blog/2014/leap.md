@@ -6,7 +6,7 @@ category: /dev/random
 tags: Leapmotion, Javascript
 slug: leap-motion
 summary: I really had a blast testing out the Leap motion, an infrared kinect type controller for the computer. It works on any OS and expose very neat APIs(unlike the kinect).
-cover: images/2014/leapmotion.jpg
+cover: /images/2014/leapmotion.jpg
 pictureCopyrights: https://www.leapmotion.com
 status: draft
 ---

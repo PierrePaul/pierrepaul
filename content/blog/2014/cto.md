@@ -5,7 +5,7 @@ category: /dev/random
 tags: devops
 slug: now-a-cto
 summary: Some of you might have heard, some of you might have seen the LinkedIn update. Here is a quick summary of how I see it and how I feel about it.
-cover: images/2014/lost.jpg
+cover: /images/2014/lost.jpg
 pictureCopyrights: http://my-dynig-soul.deviantart.com/art/lost-73989699
 pictureCopyrightsText: by My-dynig-soul
 status: published

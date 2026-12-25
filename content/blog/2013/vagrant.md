@@ -5,7 +5,7 @@ date: 2013-10-10
 category: Devops 
 tags: Vagrant
 slug: vagrant
-cover: images/2013/vagrant.jpg
+cover: /images/2013/vagrant.jpg
 pictureCopyrights: http://hque1011.deviantart.com/art/The-Wanderer-172001266
 pictureCopyrightsText: The Wanderer
 status: draft

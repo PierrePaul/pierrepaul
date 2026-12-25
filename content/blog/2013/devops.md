@@ -5,7 +5,8 @@ date: 2013-10-30
 category: DevOps 
 tags: DevOps Montreal
 slug: devops
-cover: images/2013/devops.png
+cover: /images/2013/devops.png
+status: published
 ---
 Sur le groupe de Montréal Python, j'étais tombé sur l'annonce que DevOps Montréal recommencerait à faire des sessions mensuelles. N'ayant jamais été à une de leur rencontre, j'avais quelques appréhensions. 
 

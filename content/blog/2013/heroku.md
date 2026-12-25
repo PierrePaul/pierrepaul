@@ -5,7 +5,8 @@ date: 2013-06-18
 category: DevOps
 tags: Python
 slug: heroku 
-cover: images/2013/heroku.jpg
+cover: /images/2013/heroku.jpg
+status: published
 ---
 <p>Depuis environ 6 mois que je cherche une bonne solution devops qui serait assez flexible et assez puissante pour n'importe quel type de projet, tout en restant abordable. 
 Un peu par hasard, je suis tombé sur <a href="http://get.heroku.com">Heroku</a>. J'avais déjà vu le nom passer dans les mailing lists et dans les nouvelles reliées au devops, mais il n'y a que 24 heures dans une journée et je ne lui ai pas donné le temps qu'il méritait. </p>

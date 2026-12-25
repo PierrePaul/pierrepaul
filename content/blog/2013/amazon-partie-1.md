@@ -6,7 +6,7 @@ category: DevOps
 tags: Amazon
 slug: amazon-partie-1
 summary: Introduction à Amazon. Nous allons voir la base, les différents systèmes, les limites et tous les petits trucs à penser sur leurs systèmes.
-cover: images/2013/amazon.png
+cover: /images/2013/amazon.png
 status: draft
 ---
 Cette série de trois articles vont survoler chacun des aspects les plus importants d'Amazon, vous permettant de lancer un nouveau projet sur leurs systèmes. Amazon un bon nombre de produits très pointus essayant de combler le mieux possible un problème technologique très précis. Les interfaces Web sont toujours en développement, retravaillant sans cesse l'expérience utilisateur (UX). Certains détestent, beaucoup n'aiment pas le changement, surtout lorsqu'ils sont aussi fréquents.

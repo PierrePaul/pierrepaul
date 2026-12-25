@@ -6,7 +6,7 @@
       </v-img>
     </NuxtLink>
     <v-card-subtitle class="subtitle">{{ formatDate(article.date) }}</v-card-subtitle>
-    <v-card-text class="subtitle">{{ article.summary }}</v-card-text>
+    <v-card-text class="subtitle">{{ postSummary(article) }}</v-card-text>
   </v-card>
 </template>
 <script setup>

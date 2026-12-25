@@ -94,12 +94,14 @@
 </template>
 
 <script setup>
-const { locale } = useI18n()
+const { locale, t } = useI18n()
+usePageSeo({ description: t('seo.home') })
 const version = useRuntimeConfig().public.version.slice(0, 7)
 const { data: articles } = await useAsyncData(`articles-${locale.value}`, async () => {
   const result = await queryContent('blog')
     .where({ status: 'published', language: locale.value })
     .sort({ date: -1 })
+    .only(['title', 'slug', 'date', 'summary', 'description', 'cover'])
     .limit(3)
     .find()
   return result

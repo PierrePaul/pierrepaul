@@ -5,7 +5,7 @@ category: /dev/random
 tags:  Gaming
 slug: gaming-youtube
 summary: YouTube gets it's gaming streaming platform online. Let's talk a little about this. Why did Twitch turned the offer to be brought off by Google last year. Google was quick to turn around to create a platform of it's own.
-cover: images/2015/vision.jpg
+cover: /images/2015/vision.jpg
 pictureCopyrightsText: Vision, by MikkoLagerstedt
 pictureCopyrights: http://mikkolagerstedt.deviantart.com/art/Vision-393388053
 status: published

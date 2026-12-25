@@ -15,7 +15,7 @@
             {{ formatDate(page.date) }}
           </v-card-subtitle>
           <v-card-text class="text-subtitle">
-            <p>{{ page.summary }}</p>
+            <p>{{ postSummary(page) }}</p>
           </v-card-text>
         </v-card>
       </v-col>
@@ -29,17 +29,19 @@
 </template>
 
 <script setup>
-const { locale } = useI18n()
+const { locale, t } = useI18n()
 const localePath = useLocalePath()
 
 const { data: pages } = await useAsyncData(`blog-pages-${locale.value}`, async () => {
   const result = await queryContent('blog')
     .where({ status: 'published', language: locale.value })
     .sort({ date: -1 })
-    .limit(9)
+    .only(['title', 'slug', 'date', 'summary', 'description', 'cover'])
     .find()
   return result
 })
+
+usePageSeo({ title: t('nav.blog'), description: t('seo.blog') })
 
 const formatDate = (date) => {
   if (!date) return ''

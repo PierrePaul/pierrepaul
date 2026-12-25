@@ -1,22 +1,15 @@
 import { defineNuxtConfig } from 'nuxt/config'
 
 export default defineNuxtConfig({
-  ssr: false,
   future: {
     compatibilityVersion: 4,
   },
   compatibilityDate: '2024-04-03',
   app: {
     head: {
-      titleTemplate: '%s - Pierre-Paul Lefebvre',
-      title: 'Pierre-Paul Lefebvre',
-      htmlAttrs: {
-        lang: 'en'
-      },
       meta: [
         { charset: 'utf-8' },
-        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        { hid: 'description', name: 'description', content: '' }
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' }
       ],
       link: [
         { rel: 'preconnect', href: "https://fonts.googleapis.com"},
@@ -43,13 +36,13 @@ export default defineNuxtConfig({
       {
         name: 'English',
         code: 'en',
-        iso: 'en-CA',
+        language: 'en-CA',
         file: 'en-CA.js',
       },
       {
-        name: 'Francais',
+        name: 'Français',
         code: 'fr',
-        iso: 'fr-CA',
+        language: 'fr-CA',
         file: 'fr-CA.js',
       },
     ],

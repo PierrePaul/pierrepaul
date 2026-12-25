@@ -4,8 +4,9 @@ language: fr
 date: 2013-07-09
 slug: deferred
 category: Javascript
-cover: images/2013/clock.jpg
+cover: /images/2013/clock.jpg
 pictureCopyrights: http://yellowcandyfloss.deviantart.com/art/Clock-289959263
+status: published
 ---
 <p>Je me suis souvent retrouvé dans une situation où je devais gérer plusieurs animations jquery qui dépendaient des autres.
 Example classique, je dois cacher 4 div sur 8 et remettre les bonnes classes CSS 'odd' et 'even'. </p>

@@ -8,8 +8,8 @@ summary: Je présente une bonne introduction à Vagrant pour PHPQuébec jeudi pr
 cover: /images/2014/phpquebec.png
 pictureCopyrightsText: PHPQuébec
 pictureCopyrights: http://phpquebec.org
-status: pbulished
-language: en
+status: published
+language: fr
 ---
 
 Ce jeudi prochain, le 4 septembre 2014, je présente une session de 45 minutes sur les bases de Vagrant. Je vais expliquer l'idée principale derrière l'utilisation des machines virtuelles pour le développement.

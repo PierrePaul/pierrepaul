@@ -5,10 +5,11 @@ category: /dev/random
 tags: 
 slug: Algorithms
 summary: Stumbled on this, via Hacker News. It's a pacman little game. You have to use different algorithms to build the best path to get all the food.
-cover: images/2016/pacman.jpg
+cover: /images/2016/pacman.jpg
 pictureCopyrightsText: Pacman, by schokoladentorte
 pictureCopyrights: http://schokoladentorte.deviantart.com/art/Pacman-182150043
 language: en
+status: published
 ---
 
 [Stumbled on this](http://ai.berkeley.edu/project_overview.html), via Hacker News. It's a pacman little game. You have to use different algorithms to build the best path to get all the food.

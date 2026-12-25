@@ -5,8 +5,9 @@ date: 2013-07-01
 tags: Python
 slug: pelican 
 category: /dev/random
-cover: images/2013/pelican.jpg
+cover: /images/2013/pelican.jpg
 pictureCopyrights: http://poseidonsimons-s.deviantart.com/art/pelican-surfing-62018714 
+status: published
 ---
 <p>Bon, pour les habitués, vous aurez remarqué que ce blogue a une allure quelque peu différente. Pour le plaisir, j'ai décidé de jouer un peu avec <a href="http://blog.getpelican.com/">Pelican</a> qui est un générateur de HTML (oui, du HTML pur). Ca peut sembler très bizarre, de nos jours, de vouloir mettre de côté un système comme Wordpress Drupal ou même Django qui sont plus ou moins (selon la solution) fait pour remplir les besoins d'un simple blogue comme celui ci. </p>
 <p>C'est cependant un choix logique, rien n'est plus rapide qu'une page HTML simple. Un autre problème que je voyais souvent en utilisant une solution spécialisée, c'était la maintenance. À l'origine, un blogue devrait permettre de créer des articles, de les publier ou non et d'afficher en liste chacun de ses articles. </p>
@@ -36,5 +37,5 @@ pictureCopyrights: http://poseidonsimons-s.deviantart.com/art/pelican-surfing-62
 <p>Créer un thème sur Pelican n'était pas une partie de plaisir. Peut-être lié à mon manque d'expérience, mais il m'était difficile de débuggué le contenu de chaque variable. Pelican étant open-source et en python, il était quand même facile de fouiller dans le code et de comprendre la structure de chaque variable, mais ce n'était pas plaisant. Pour l'instant, j'adore Pelican. Déjà quand le blogue étant en Drupal, j'écrivais chacun de mes articles dans Vim en format Markdown. Je fesais ensuite la traduction en HTML manuellement parce que je n'étais jamais satisfait de la conversion automatique markdown &gt; HTML. C'était long, pénible et presqu'à chaque fois que j'écrivais un article, je devais mettre à jour mon installation (parce qu'un profesionnel, ça garde son installation Drupal à jour) ;).</p>
 <p>Pour la postérité, voici la page d'accueil de l'ancien système:
 <div class="image">
-<img src="/static/images/2013/liteweb-old.png" />
+<img src="/images/2013/liteweb-old.png" />
 </div></p>

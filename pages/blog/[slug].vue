@@ -30,30 +30,22 @@
 const route = useRoute()
 const { data: article } = await useAsyncData(`blog-${route.params.slug}`, async () => {
   return await queryContent('blog')
-    .where({ slug: route.params.slug })
-    .findOne()
+    .where({ slug: route.params.slug, status: 'published' })
+    .find()
+    .then(([post]) => post ?? null)
 })
 
-useHead({
-  title: article.value?.title,
-  meta: [
-    {
-      name: 'description',
-      content: article.value?.summary
-    },
-    {
-      property: 'og:title',
-      content: article.value?.title
-    },
-    {
-      property: 'og:description',
-      content: article.value?.summary
-    },
-    {
-      property: 'og:image',
-      content: article.value?.cover
-    }
-  ]
+if (!article.value) {
+  throw createError({ statusCode: 404, statusMessage: 'Page not found', fatal: true })
+}
+
+usePageSeo({
+  title: article.value.title,
+  description: postSummary(article.value),
+  image: article.value.cover,
+  path: postPath(article.value),
+  published: article.value.date,
+  lang: article.value.language,
 })
 
 const formatDate = (date) => {

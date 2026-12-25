@@ -5,8 +5,9 @@ date: 2013-01-02
 category: DevOps
 tags: Git, Gitlab, Open-source, Contribution 
 slug: gitlabhq
-cover: images/2013/gitlab.png
+cover: /images/2013/gitlab.png
 summary: <p>Tout le monde connait maintenant <a href="http://en.wikipedia.org/wiki/Github">github</a>. Le site est principalement utilisé pour la gestion du code de projets open-source. <a href="http://www.github.com">Github</a> offre la possibilité d'avoir des comptes payants, qui permette aux utilisateurs de créer des projets qui sont privés. Vous pouvez donc gérer les droits d'accès sur chaque projet. Le seul problème, c'est qu'il faut <a href="https://github.com/plans">payer</a>. Pour 7$ par mois vous pouvez avoir jusqu'à 5 projets privés et 12$ pour gérer jusqu'à 10 projets privés.</p>
+status: published
 ---
 <p>Tout le monde connait maintenant <a href="http://en.wikipedia.org/wiki/Github">github</a>. Le site est principalement utilisé pour la gestion du code de projets open-source. <a href="http://www.github.com">Github</a> offre la possibilité d'avoir des comptes payants, qui permette aux utilisateurs de créer des projets qui sont privés. Vous pouvez donc gérer les droits d'accès sur chaque projet. Le seul problème, c'est qu'il faut <a href="https://github.com/plans">payer</a>. Pour 7$ par mois vous pouvez avoir 5 projets privés et 12$ pour gérer jusqu'à 10 projets privés.</p>
 <p>J'utilise énormement git. Pour mes configurations personnelles, mes articles de blogue ou encore n'importe quel projet test que je commence pour le plaisir. Cinq projets par mois, c'est vraiment minuscule. Je devrais donc, au minimum payer 12$ par mois pour gérer mes projets git. On parle de 144$ par année pour gérer du code. Vous me trouverez peut-être radin, mais avant de payer ~150$ pour github, je payerais pour un autre serveur ou j'augmenterais la RAM de mon serveur VPS actuel.</p>

@@ -5,7 +5,8 @@ date: 2013-07-27
 category: /dev/random
 tags: Ubuntu, Open-source
 slug: ubuntu-edge
-cover: images/2013/edge.jpg
+cover: /images/2013/edge.jpg
+status: published
 ---
 Chaque mois un nouveau modèle de téléphone attaque le marché  avec des nouvelles fonctionnalités, du _hardware_ spécial qui devrait amener les utilisateurs à acheter leur nouvel appareil à 600$. La très grande majorité de ces téléphones fonctionnent avec Android, mais ce mois-ci nous avons quelque chose de spécial.
 

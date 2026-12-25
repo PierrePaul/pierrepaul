@@ -7,6 +7,10 @@ export default {
     contact: 'Me contacter',
     blog: 'Blogue',
   },
+  seo: {
+    home: 'Pierre-Paul Lefebvre, développeur web et Drupal au Québec. Projets, expertise et blogue.',
+    blog: 'Les articles de Pierre-Paul Lefebvre sur Drupal, les serveurs, Python et le métier de développeur.',
+  },
   index: {
     title: 'Je suis Pierre-Paul',
     latest: 'Derniers articles',
@@ -21,5 +25,8 @@ export default {
   },
   errors: {
     no_results: 'Aucun résultat',
+    not_found: 'Page introuvable',
+    other: 'Une erreur est survenue',
+    home: 'Retour à l’accueil',
   }
 }

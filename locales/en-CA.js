@@ -7,6 +7,10 @@ export default {
     contact: 'Contact me',
     blog: 'Blog',
   },
+  seo: {
+    home: 'Pierre-Paul Lefebvre, Drupal and web developer in Quebec. Projects, expertise and blog.',
+    blog: 'Posts by Pierre-Paul Lefebvre about Drupal, servers, Python and the job of a developer.',
+  },
   index: {
     title: 'I am Pierre-Paul',
     latest: 'Latest blog posts',
@@ -21,5 +25,8 @@ export default {
   },
   errors: {
     no_results: 'No results found',
+    not_found: 'Page not found',
+    other: 'Something went wrong',
+    home: 'Back to the home page',
   }
 }

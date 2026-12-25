@@ -5,8 +5,9 @@ date: 2012-09-28
 category: Contribution
 slug: premier-commit
 summary: Dur à croire, moi qui est un fervent utilisateur de Drupal, jusqu'à ce jour je n'avais jamais publié de modules ou fait de rustine(patch). C'est maintenant chose faite!
-cover: images/2012/I-have-no-idea-what-I-am-doing.jpg
+cover: /images/2012/I-have-no-idea-what-I-am-doing.jpg
 tags: Open-source, Drupal
+status: published
 ---
 <p>Dur à croire, moi qui est un fervent utilisateur de Drupal, jusqu'à ce jour je n'avais jamais publié de modules ou fait de rustine(patch). C'est maintenant chose faite!</p>
 <p>J'ai publié il y a deux semaines une petite rustine pour Views. Plus spécifiquement, un nouveau champs qui permet de filtrer les résultats de la vue. 

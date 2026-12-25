@@ -12,7 +12,7 @@ status: published
 language: en
 ---
 
-Last [article]({filename}/articles/2018/rasa.md) I mentioned I really loved Rasa (let's focus on Rasa Core 0.11.x) and I think I still do, but having developed a real application with a real life use case, I've found many glaring issues.
+Last [article](/blog/rasa-core-nlu) I mentioned I really loved Rasa (let's focus on Rasa Core 0.11.x) and I think I still do, but having developed a real application with a real life use case, I've found many glaring issues.
 
 What do you mean, user retention?
 ---------------------------------

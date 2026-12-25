@@ -5,7 +5,8 @@ date: 2012-11-25
 category: Contribution
 tags: Drupal, Open-source 
 slug: drupal-commons-montreal 
-cover: images/2012/drupal-commons.jpg
+cover: /images/2012/drupal-commons.jpg
+status: published
 ---
 <p>Depuis quelques semaines déjà, je travaille tant que possible sur <a href="https://drupal.org/project/commons">Drupal Commons</a>. Cette distribution remplacera très bientôt ce qui est déjà disponible sur http://groups.drupal.org.
 Groups (ou Commons) permet aux utilisateurs de créer des groupes (heh oui!), des événements et des pages Wiki associés à leur groupe. Ce site est essentiel présentement à l'écosystème de la communauté (locale et mondiale).</p>

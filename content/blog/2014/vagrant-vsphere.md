@@ -6,7 +6,7 @@ category: DevOps
 tags: VMWare
 slug: vagrant-vsphere-intro
 summary: 
-cover: images/2014/
+cover: /images/2014/
 pictureCopyrightsText:
 pictureCopyrights: 
 status: draft

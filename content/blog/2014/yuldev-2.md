@@ -9,7 +9,7 @@ cover: /images/2014/yuldev.png
 pictureCopyrightsText: Capture d'écran de l'entrevue entre Christian Aubry et Frédéric Harper
 pictureCopyrights: https://www.youtube.com/watch?v=giRKb73PraQ
 status: published
-language: en
+language: fr
 ---
 
 Lundi passé, j'assistais au deuxième événement du YulDev, un nouveau _usergroup_ montréalais. L'idée (à ma connaissance en tout cas) a pris naissance au PyCon lors d'une conversation avec [Frédéric Harper](http://outofcomfortzone.net/). 

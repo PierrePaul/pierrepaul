@@ -6,7 +6,7 @@ category: Varnish
 tags: Sysadmin
 slug: nom-backend-varnish
 summary: Petit truc pour ajouter le nom du backend utilisé par Varnish lors de sa requête. Ça prend malheureusement un peu d'imagination pour réussir ce petit truc vraiment utile. Cet article devrait rendre le tout plus simple.
-cover: images/2013/problems.pnb
+cover: /images/2013/problems.pnb
 pictureCopyrights: http://tooga.deviantart.com/art/Problems-332896150
 status: draft
 ---
